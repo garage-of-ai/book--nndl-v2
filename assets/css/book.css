@@ -849,3 +849,10 @@ aside.sidenote .ltx_p, .footnote { margin: 0; text-indent: 0; }
 .index-entries { columns: 2 18em; column-gap: 2em; padding-left: 0; list-style: none; font-size: .84em; }
 .index-entries li { break-inside: avoid; margin: .15em 0; }
 .index-vi { font-weight: 600; }
+
+/* KaTeX */
+.katex { font-size: 1.12em; text-indent: 0; }
+.katex-display { margin: .9em 0; overflow-x: auto; overflow-y: hidden; padding: .15em 0; }
+.equation .katex-display, .eq-body .katex-display { margin: .2em 0; }
+.peek .katex, figcaption .katex { font-size: 1.05em; }
+.nowrap { white-space: nowrap; }
